@@ -1,0 +1,14 @@
+body { background-color: #f8f9fa; }
+.navbar-brand { font-weight: 600; }
+.card { border-radius: .75rem; }
+.table thead th { white-space: nowrap; }
+.table .badge { min-width: 2.25rem; }
+
+/* Kolom Aksi tetap terlihat saat tabel digeser horizontal di layar sempit. */
+.table-aksi th:last-child,
+.table-aksi td:last-child {
+    position: sticky;
+    right: 0;
+    background-color: var(--bs-body-bg);
+    border-left: 1px solid var(--bs-border-color);
+}
